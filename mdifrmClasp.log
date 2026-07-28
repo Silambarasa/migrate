@@ -1,0 +1,216 @@
+Line 15: Class MSComctlLib.ImageList of control imlOwn was not a loaded control class.
+Line 93: Class MSComctlLib.ListView of control lvwMstrReports was not a loaded control class.
+Line 151: Class MSComctlLib.ListView of control lvwReports was not a loaded control class.
+Line 209: Class MSComctlLib.ListView of control lvwPerformanceReports was not a loaded control class.
+Line 267: Class MSComctlLib.ListView of control lvwAnalysisReports was not a loaded control class.
+Line 352: Class MSComctlLib.ListView of control lvwInventoryReports was not a loaded control class.
+Line 411: Class MSComctlLib.ImageList of control imlClaspAction was not a loaded control class.
+Line 651: Class MSComctlLib.ListView of control lvwDataAdmin was not a loaded control class.
+Line 718: Class MSComctlLib.ListView of control lvwDataEntry was not a loaded control class.
+Line 785: Class MSComctlLib.ListView of control lvwFollowups was not a loaded control class.
+Line 852: Class MSComctlLib.ListView of control lvwAnalysis was not a loaded control class.
+Line 919: Class MSComctlLib.ListView of control lvwPlanner was not a loaded control class.
+Line 986: Class MSComctlLib.StatusBar of control staClasp was not a loaded control class.
+Line 11: Property Icon in mdifrmClasp had an invalid file reference.
+Line 18: The property name _ExtentX in imlOwn is invalid.
+Line 19: The property name _ExtentY in imlOwn is invalid.
+Line 21: The property name ImageWidth in imlOwn is invalid.
+Line 22: The property name ImageHeight in imlOwn is invalid.
+Line 23: The property name MaskColor in imlOwn is invalid.
+Line 24: The property name _Version in imlOwn is invalid.
+Line 28: Property Picture in ListImage1 had an invalid file reference.
+Line 32: Property Picture in ListImage2 had an invalid file reference.
+Line 36: Property Picture in ListImage3 had an invalid file reference.
+Line 40: Property Picture in ListImage4 had an invalid file reference.
+Line 43: The property name Images in imlOwn is invalid.
+Line 99: The property name _ExtentX in lvwMstrReports is invalid.
+Line 100: The property name _ExtentY in lvwMstrReports is invalid.
+Line 101: The property name View in lvwMstrReports is invalid.
+Line 102: The property name LabelEdit in lvwMstrReports is invalid.
+Line 103: The property name LabelWrap in lvwMstrReports is invalid.
+Line 104: The property name HideSelection in lvwMstrReports is invalid.
+Line 105: The property name HideColumnHeaders in lvwMstrReports is invalid.
+Line 106: The property name FullRowSelect in lvwMstrReports is invalid.
+Line 107: The property name GridLines in lvwMstrReports is invalid.
+Line 108: The property name _Version in lvwMstrReports is invalid.
+Line 121: The property name NumItems in lvwMstrReports is invalid.
+Line 125: The property name ColumnHeader(1) in lvwMstrReports is invalid.
+Line 130: The property name ColumnHeader(2) in lvwMstrReports is invalid.
+Line 157: The property name _ExtentX in lvwReports is invalid.
+Line 158: The property name _ExtentY in lvwReports is invalid.
+Line 159: The property name View in lvwReports is invalid.
+Line 160: The property name LabelEdit in lvwReports is invalid.
+Line 161: The property name LabelWrap in lvwReports is invalid.
+Line 162: The property name HideSelection in lvwReports is invalid.
+Line 163: The property name HideColumnHeaders in lvwReports is invalid.
+Line 164: The property name FullRowSelect in lvwReports is invalid.
+Line 165: The property name GridLines in lvwReports is invalid.
+Line 166: The property name _Version in lvwReports is invalid.
+Line 179: The property name NumItems in lvwReports is invalid.
+Line 183: The property name ColumnHeader(1) in lvwReports is invalid.
+Line 188: The property name ColumnHeader(2) in lvwReports is invalid.
+Line 215: The property name _ExtentX in lvwPerformanceReports is invalid.
+Line 216: The property name _ExtentY in lvwPerformanceReports is invalid.
+Line 217: The property name View in lvwPerformanceReports is invalid.
+Line 218: The property name LabelEdit in lvwPerformanceReports is invalid.
+Line 219: The property name LabelWrap in lvwPerformanceReports is invalid.
+Line 220: The property name HideSelection in lvwPerformanceReports is invalid.
+Line 221: The property name HideColumnHeaders in lvwPerformanceReports is invalid.
+Line 222: The property name FullRowSelect in lvwPerformanceReports is invalid.
+Line 223: The property name GridLines in lvwPerformanceReports is invalid.
+Line 224: The property name _Version in lvwPerformanceReports is invalid.
+Line 237: The property name NumItems in lvwPerformanceReports is invalid.
+Line 241: The property name ColumnHeader(1) in lvwPerformanceReports is invalid.
+Line 246: The property name ColumnHeader(2) in lvwPerformanceReports is invalid.
+Line 273: The property name _ExtentX in lvwAnalysisReports is invalid.
+Line 274: The property name _ExtentY in lvwAnalysisReports is invalid.
+Line 275: The property name View in lvwAnalysisReports is invalid.
+Line 276: The property name LabelEdit in lvwAnalysisReports is invalid.
+Line 277: The property name LabelWrap in lvwAnalysisReports is invalid.
+Line 278: The property name HideSelection in lvwAnalysisReports is invalid.
+Line 279: The property name HideColumnHeaders in lvwAnalysisReports is invalid.
+Line 280: The property name FullRowSelect in lvwAnalysisReports is invalid.
+Line 281: The property name GridLines in lvwAnalysisReports is invalid.
+Line 282: The property name _Version in lvwAnalysisReports is invalid.
+Line 295: The property name NumItems in lvwAnalysisReports is invalid.
+Line 299: The property name ColumnHeader(1) in lvwAnalysisReports is invalid.
+Line 304: The property name ColumnHeader(2) in lvwAnalysisReports is invalid.
+Line 358: The property name _ExtentX in lvwInventoryReports is invalid.
+Line 359: The property name _ExtentY in lvwInventoryReports is invalid.
+Line 360: The property name View in lvwInventoryReports is invalid.
+Line 361: The property name LabelEdit in lvwInventoryReports is invalid.
+Line 362: The property name LabelWrap in lvwInventoryReports is invalid.
+Line 363: The property name HideSelection in lvwInventoryReports is invalid.
+Line 364: The property name HideColumnHeaders in lvwInventoryReports is invalid.
+Line 365: The property name FullRowSelect in lvwInventoryReports is invalid.
+Line 366: The property name GridLines in lvwInventoryReports is invalid.
+Line 367: The property name _Version in lvwInventoryReports is invalid.
+Line 380: The property name NumItems in lvwInventoryReports is invalid.
+Line 384: The property name ColumnHeader(1) in lvwInventoryReports is invalid.
+Line 389: The property name ColumnHeader(2) in lvwInventoryReports is invalid.
+Line 414: The property name _ExtentX in imlClaspAction is invalid.
+Line 415: The property name _ExtentY in imlClaspAction is invalid.
+Line 417: The property name ImageWidth in imlClaspAction is invalid.
+Line 418: The property name ImageHeight in imlClaspAction is invalid.
+Line 419: The property name MaskColor in imlClaspAction is invalid.
+Line 420: The property name _Version in imlClaspAction is invalid.
+Line 424: Property Picture in ListImage1 had an invalid file reference.
+Line 428: Property Picture in ListImage2 had an invalid file reference.
+Line 432: Property Picture in ListImage3 had an invalid file reference.
+Line 436: Property Picture in ListImage4 had an invalid file reference.
+Line 440: Property Picture in ListImage5 had an invalid file reference.
+Line 444: Property Picture in ListImage6 had an invalid file reference.
+Line 448: Property Picture in ListImage7 had an invalid file reference.
+Line 452: Property Picture in ListImage8 had an invalid file reference.
+Line 456: Property Picture in ListImage9 had an invalid file reference.
+Line 460: Property Picture in ListImage10 had an invalid file reference.
+Line 464: Property Picture in ListImage11 had an invalid file reference.
+Line 468: Property Picture in ListImage12 had an invalid file reference.
+Line 472: Property Picture in ListImage13 had an invalid file reference.
+Line 476: Property Picture in ListImage14 had an invalid file reference.
+Line 480: Property Picture in ListImage15 had an invalid file reference.
+Line 484: Property Picture in ListImage16 had an invalid file reference.
+Line 488: Property Picture in ListImage17 had an invalid file reference.
+Line 492: Property Picture in ListImage18 had an invalid file reference.
+Line 496: Property Picture in ListImage19 had an invalid file reference.
+Line 500: Property Picture in ListImage20 had an invalid file reference.
+Line 504: Property Picture in ListImage21 had an invalid file reference.
+Line 508: Property Picture in ListImage22 had an invalid file reference.
+Line 512: Property Picture in ListImage23 had an invalid file reference.
+Line 516: Property Picture in ListImage24 had an invalid file reference.
+Line 520: Property Picture in ListImage25 had an invalid file reference.
+Line 524: Property Picture in ListImage26 had an invalid file reference.
+Line 528: Property Picture in ListImage27 had an invalid file reference.
+Line 532: Property Picture in ListImage28 had an invalid file reference.
+Line 536: Property Picture in ListImage29 had an invalid file reference.
+Line 540: Property Picture in ListImage30 had an invalid file reference.
+Line 544: Property Picture in ListImage31 had an invalid file reference.
+Line 548: Property Picture in ListImage32 had an invalid file reference.
+Line 552: Property Picture in ListImage33 had an invalid file reference.
+Line 556: Property Picture in ListImage34 had an invalid file reference.
+Line 560: Property Picture in ListImage35 had an invalid file reference.
+Line 564: Property Picture in ListImage36 had an invalid file reference.
+Line 568: Property Picture in ListImage37 had an invalid file reference.
+Line 572: Property Picture in ListImage38 had an invalid file reference.
+Line 576: Property Picture in ListImage39 had an invalid file reference.
+Line 580: Property Picture in ListImage40 had an invalid file reference.
+Line 584: Property Picture in ListImage41 had an invalid file reference.
+Line 588: Property Picture in ListImage42 had an invalid file reference.
+Line 592: Property Picture in ListImage43 had an invalid file reference.
+Line 596: Property Picture in ListImage44 had an invalid file reference.
+Line 600: Property Picture in ListImage45 had an invalid file reference.
+Line 604: Property Picture in ListImage46 had an invalid file reference.
+Line 608: Property Picture in ListImage47 had an invalid file reference.
+Line 612: Property Picture in ListImage48 had an invalid file reference.
+Line 616: Property Picture in ListImage49 had an invalid file reference.
+Line 620: Property Picture in ListImage50 had an invalid file reference.
+Line 623: The property name Images in imlClaspAction is invalid.
+Line 657: The property name _ExtentX in lvwDataAdmin is invalid.
+Line 658: The property name _ExtentY in lvwDataAdmin is invalid.
+Line 659: The property name View in lvwDataAdmin is invalid.
+Line 660: The property name LabelEdit in lvwDataAdmin is invalid.
+Line 661: The property name LabelWrap in lvwDataAdmin is invalid.
+Line 662: The property name HideSelection in lvwDataAdmin is invalid.
+Line 663: The property name HideColumnHeaders in lvwDataAdmin is invalid.
+Line 664: The property name FullRowSelect in lvwDataAdmin is invalid.
+Line 665: The property name GridLines in lvwDataAdmin is invalid.
+Line 666: The property name _Version in lvwDataAdmin is invalid.
+Line 679: The property name NumItems in lvwDataAdmin is invalid.
+Line 683: The property name ColumnHeader(1) in lvwDataAdmin is invalid.
+Line 688: The property name ColumnHeader(2) in lvwDataAdmin is invalid.
+Line 724: The property name _ExtentX in lvwDataEntry is invalid.
+Line 725: The property name _ExtentY in lvwDataEntry is invalid.
+Line 726: The property name View in lvwDataEntry is invalid.
+Line 727: The property name LabelEdit in lvwDataEntry is invalid.
+Line 728: The property name LabelWrap in lvwDataEntry is invalid.
+Line 729: The property name HideSelection in lvwDataEntry is invalid.
+Line 730: The property name HideColumnHeaders in lvwDataEntry is invalid.
+Line 731: The property name FullRowSelect in lvwDataEntry is invalid.
+Line 732: The property name GridLines in lvwDataEntry is invalid.
+Line 733: The property name _Version in lvwDataEntry is invalid.
+Line 746: The property name NumItems in lvwDataEntry is invalid.
+Line 750: The property name ColumnHeader(1) in lvwDataEntry is invalid.
+Line 755: The property name ColumnHeader(2) in lvwDataEntry is invalid.
+Line 791: The property name _ExtentX in lvwFollowups is invalid.
+Line 792: The property name _ExtentY in lvwFollowups is invalid.
+Line 793: The property name View in lvwFollowups is invalid.
+Line 794: The property name LabelEdit in lvwFollowups is invalid.
+Line 795: The property name LabelWrap in lvwFollowups is invalid.
+Line 796: The property name HideSelection in lvwFollowups is invalid.
+Line 797: The property name HideColumnHeaders in lvwFollowups is invalid.
+Line 798: The property name FullRowSelect in lvwFollowups is invalid.
+Line 799: The property name GridLines in lvwFollowups is invalid.
+Line 800: The property name _Version in lvwFollowups is invalid.
+Line 813: The property name NumItems in lvwFollowups is invalid.
+Line 817: The property name ColumnHeader(1) in lvwFollowups is invalid.
+Line 822: The property name ColumnHeader(2) in lvwFollowups is invalid.
+Line 858: The property name _ExtentX in lvwAnalysis is invalid.
+Line 859: The property name _ExtentY in lvwAnalysis is invalid.
+Line 860: The property name View in lvwAnalysis is invalid.
+Line 861: The property name LabelEdit in lvwAnalysis is invalid.
+Line 862: The property name LabelWrap in lvwAnalysis is invalid.
+Line 863: The property name HideSelection in lvwAnalysis is invalid.
+Line 864: The property name HideColumnHeaders in lvwAnalysis is invalid.
+Line 865: The property name FullRowSelect in lvwAnalysis is invalid.
+Line 866: The property name GridLines in lvwAnalysis is invalid.
+Line 867: The property name _Version in lvwAnalysis is invalid.
+Line 880: The property name NumItems in lvwAnalysis is invalid.
+Line 884: The property name ColumnHeader(1) in lvwAnalysis is invalid.
+Line 889: The property name ColumnHeader(2) in lvwAnalysis is invalid.
+Line 925: The property name _ExtentX in lvwPlanner is invalid.
+Line 926: The property name _ExtentY in lvwPlanner is invalid.
+Line 927: The property name View in lvwPlanner is invalid.
+Line 928: The property name LabelEdit in lvwPlanner is invalid.
+Line 929: The property name LabelWrap in lvwPlanner is invalid.
+Line 930: The property name HideSelection in lvwPlanner is invalid.
+Line 931: The property name HideColumnHeaders in lvwPlanner is invalid.
+Line 932: The property name FullRowSelect in lvwPlanner is invalid.
+Line 933: The property name GridLines in lvwPlanner is invalid.
+Line 934: The property name _Version in lvwPlanner is invalid.
+Line 947: The property name NumItems in lvwPlanner is invalid.
+Line 951: The property name ColumnHeader(1) in lvwPlanner is invalid.
+Line 956: The property name ColumnHeader(2) in lvwPlanner is invalid.
+Line 993: The property name _ExtentX in staClasp is invalid.
+Line 994: The property name _ExtentY in staClasp is invalid.
+Line 995: The property name _Version in staClasp is invalid.
+Line 1022: The property name Panels in staClasp is invalid.

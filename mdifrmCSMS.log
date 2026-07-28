@@ -1,0 +1,16 @@
+Line 78: Class SMTPControl.SMTP of control SMTP1 was not a loaded control class.
+Line 81: The property name _ExtentX in SMTP1 is invalid.
+Line 82: The property name _ExtentY in SMTP1 is invalid.
+Line 83: The property name Server in SMTP1 is invalid.
+Line 84: The property name Port in SMTP1 is invalid.
+Line 85: The property name Username in SMTP1 is invalid.
+Line 86: The property name Password in SMTP1 is invalid.
+Line 87: The property name SendTo in SMTP1 is invalid.
+Line 88: The property name CC in SMTP1 is invalid.
+Line 89: The property name BCC in SMTP1 is invalid.
+Line 90: The property name MailFrom in SMTP1 is invalid.
+Line 91: The property name Charset in SMTP1 is invalid.
+Line 92: The property name MailDate in SMTP1 is invalid.
+Line 93: The property name MessageSubject in SMTP1 is invalid.
+Line 94: The property name MessageText in SMTP1 is invalid.
+Line 95: The property name MessageHTML in SMTP1 is invalid.
